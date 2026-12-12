@@ -2,11 +2,9 @@
   "name": "amer-karim-gravitation-orbits",
   "version": "1.0.0",
   "private": true,
-  "description": "Gravitation and orbits calculator: g with height, weight, Newton's law, orbital and escape speed, Kepler, by Amer Karim",
+  "description": "Gravitation and orbits by Amer Karim: g at a height, the weight there, the pull between two masses, the speed and period of a circular orbit, escape speed, the radius a period needs, Kepler's third law and the energy of a satellite",
   "type": "commonjs",
-  "scripts": {
-    "test": "node --test"
-  },
+  "scripts": { "test": "node --test" },
   "license": "MIT",
   "author": "Amer Karim"
 }
